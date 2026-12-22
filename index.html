@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Price pages for local businesses, by Vivaan Shah</title>
+<meta name="description" content="Web pages that show your customers a price before they call. $250, and you see it finished before you pay.">
+<meta property="og:title" content="Show the price before they call.">
+<meta property="og:description" content="Web pages for local businesses. $250, and you see it finished before you pay.">
+<meta property="og:image" content="https://vivexplorer.github.io/price-pages/share.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap top"><a class="name" href="#top">Vivaan Shah</a><a href="#ask">Get one made</a></header>
+<main id="top">
+<section class="wrap hero">
+  <h1>Show the price before they call.</h1>
+  <div><p class="lead">I build pages that let your customers work out their own price. $250, and you see it finished before you pay.</p>
+  <a class="btn" href="#ask">Get one made</a></div>
+</section>
+<section class="band haul"><div class="wrap">
+  <div class="say"><h2>Load the truck</h2><p>For junk removal. Customers pick what they want gone and see how much of the truck it fills.</p><p class="act"><button type="button" class="btn try" data-s="hauling">Try it here</button><a href="https://vivexplorer.github.io/sample-hauling-site/">Open the full page</a></p></div>
+  <div class="view" id="hauling"><picture><source media="(max-width:760px)" srcset="hauling-phone.webp" width="780" height="1320"><img src="hauling.webp" width="1800" height="1140" alt="Sample page: a red truck loaded with a sofa, fridge, mattress, desk and boxes, with $245 on the cab."></picture></div>
+</div></section>
+<section class="band clean"><div class="wrap">
+  <div class="say"><h2>Tap the rooms</h2><p>For house cleaning. Customers choose rooms on a floor plan, then pick a day.</p><p class="act"><button type="button" class="btn try" data-s="cleaning">Try it here</button><a href="https://vivexplorer.github.io/sample-cleaning-site/">Open the full page</a></p></div>
+  <div class="view" id="cleaning"><picture><source media="(max-width:760px)" srcset="cleaning-phone.webp" width="780" height="1320"><img loading="lazy" src="cleaning.webp" width="1800" height="1140" alt="Sample page: a floor plan with three rooms chosen and a price of $150."></picture></div>
+</div></section>
+<section class="band heat"><div class="wrap">
+  <div class="say"><h2>Pick a visit</h2><p>For furnace repair. The first thing people see is the next open time.</p><p class="act"><button type="button" class="btn try" data-s="heating">Try it here</button><a href="https://vivexplorer.github.io/sample-heating-site/">Open the full page</a></p></div>
+  <div class="view" id="heating"><picture><source media="(max-width:760px)" srcset="heating-phone.webp" width="780" height="1320"><img loading="lazy" src="heating.webp" width="1800" height="1140" alt="Sample page: open furnace repair visits for the next three days."></picture></div>
+</div></section>
+<section class="wrap terms">
+  <h2>How it works</h2>
+  <ol>
+    <li><b>You send your prices.</b> Your services, what you charge and the days you’re closed.</li>
+    <li><b>I build your page.</b> Your name, colors and prices, made for phones first. Requests reach you by email or text.</li>
+    <li><b>You try it, then decide.</b> Keep it for $250, or pay nothing and I take it down.</li>
+  </ol>
+</section>
+<section class="ask" id="ask"><div class="wrap">
+  <h2>Tell me what you charge for.</h2>
+  <div><p class="lead">Your trade and your website, if you have one, are enough to start.</p>
+  <a class="btn light" id="mail" href="https://github.com/Vivexplorer">Email Vivaan</a><p id="addr"></p></div>
+</div></section>
+</main>
+<footer class="wrap"><p>The three companies shown are made up, and so are their prices. I design and build these pages with AI tools.</p></footer>
+<script>
+const a=['vivaanscontent057','gmail.com'].join('@'),m=document.getElementById('mail');
+m.href='mailto:'+a+'?subject='+encodeURIComponent('A price page for my business')+'&body='+encodeURIComponent('Business name:\nWhat we do:\nWebsite (if any):\n');
+document.getElementById('addr').textContent=a;
+document.querySelectorAll('.try').forEach(b=>b.addEventListener('click',()=>{const v=document.getElementById(b.dataset.s),u='https://vivexplorer.github.io/sample-'+b.dataset.s+'-site/';
+ if(matchMedia('(max-width:1000px)').matches){location.href=u;return}
+ if(v.querySelector('iframe'))return;const f=document.createElement('iframe');f.src=u;f.title=b.closest('.say').querySelector('h2').textContent+', working sample';v.append(f);b.textContent='It’s live, go ahead';f.focus()}));
+</script>
+</body>
+</html>
